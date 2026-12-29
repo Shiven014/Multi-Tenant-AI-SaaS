@@ -1,0 +1,42 @@
+# Environment & secrets (never commit these)
+.env
+.env.*
+*.env
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build & production outputs
+dist/
+dist-ssr/
+build/
+
+# Local data / spreadsheets (covers expense_detail & income_detail)
+*.xlsx
+*.xls
+*.csv
+
+# Logs & cache
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.cache/
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.local
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+*.svg
